@@ -87,7 +87,7 @@ These are indicative recommendations, not a certified minimum hardware specifica
 ## Pricing & availability
 
 <div align="center">
-  <h2>£49.99 — proposed one-time price</h2>
+  <h2>£29.99 — proposed one-time price</h2>
   <p>One edition. All included features. No mandatory monthly subscription.</p>
 </div>
 
