@@ -113,7 +113,7 @@ These are indicative recommendations, not a certified minimum hardware specifica
 
 | Feature | FREE preview | PRO early access |
 | --- | --- | --- |
-| Price | Free | **£29.99 one-time introductory price** |
+| Price | Free | **£5.00 a month** |
 | Short-form export | 720 × 1280, watermarked | 1080 × 1920, optional watermark |
 | Source duration | 15 minutes | No edition-imposed limit |
 | Suggestions per analysis | Up to 3 | No edition-imposed limit |
